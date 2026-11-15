@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keipohl.com/sitemap.xml
+Sitemap: https://keipohl.com/tutoring/sitemap.xml
